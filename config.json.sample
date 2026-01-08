@@ -1,0 +1,4 @@
+{
+  "slackBotToken": "xoxb-your-slack-bot-token",
+  "slackTarget": "U123456789"
+}
